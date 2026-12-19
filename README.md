@@ -6,7 +6,7 @@ A frontend to browse Twitch chat logging services, including your own.
 </div>
 
 ## About this repo.
-This is a project that let's you neatly manage and view the Twitch chatlogs of various channels that you frequent. It takes a lot of inspiration from [Peepochat](https://github.com/rcwowo/peepochat)'s interface to feel familiar while serving a different focus.
+This is a project that let's you neatly manage and view the Twitch chatlogs of various channels that you frequent. It takes a lot of inspiration from [Peepochat](https://github.com/peepochatapp/web)'s interface to feel familiar while serving a different focus.
 
 The project itself works by querying multiple built-in [rustlog-compatible](https://github.com/boring-nick/rustlog) APIs, while also having the ability to add your own sources in the event that you self-host your own logs, or just want to add a different server.
 
